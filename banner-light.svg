@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Larisea · 遇事不决，可问春风">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#faf9f6"/>
+      <stop offset="1" stop-color="#f3f1eb"/>
+    </linearGradient>
+    <linearGradient id="hillFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dce8e3"/>
+      <stop offset="1" stop-color="#eef0ea"/>
+    </linearGradient>
+    <linearGradient id="hillMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c8d9d2"/>
+      <stop offset="1" stop-color="#e2e8e1"/>
+    </linearGradient>
+    <linearGradient id="hillNear" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b3c9c0"/>
+      <stop offset="1" stop-color="#d9e1d9"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c9d8cf" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#c9d8cf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#paper)"/>
+
+  <!-- 淡青格线，给留白结构 -->
+  <g stroke="#7d9c92" stroke-opacity="0.09" stroke-width="1">
+    <path d="M0 76H1200M0 152H1200M0 228H1200M0 304H1200"/>
+    <path d="M150 0V340M450 0V340M750 0V340M1050 0V340"/>
+  </g>
+
+  <!-- 月 -->
+  <circle cx="262" cy="96" r="70" fill="url(#moonGlow)"/>
+  <circle cx="262" cy="96" r="24" fill="none" stroke="#9ab3a7" stroke-opacity="0.55" stroke-width="1.2"/>
+
+  <!-- 远山 -->
+  <path fill="url(#hillFar)" d="M0 226C92 198 152 214 226 184 296 156 356 196 430 170 506 144 566 184 642 162 720 140 780 178 856 158 940 136 1004 172 1080 150 1136 134 1170 140 1200 134V340H0Z"/>
+  <path fill="url(#hillMid)" d="M0 264C96 238 168 260 250 232 334 204 396 246 478 220 562 194 626 236 708 212 792 188 852 226 936 204 1016 184 1076 216 1144 198 1172 190 1188 192 1200 190V340H0Z"/>
+  <path fill="url(#hillNear)" d="M0 306C104 286 190 304 288 280 388 256 462 294 560 272 660 250 732 288 830 268 928 248 990 280 1080 262 1132 252 1172 262 1200 256V340H0Z"/>
+
+  <!-- 风纹 -->
+  <g fill="none" stroke="#6f9488" stroke-linecap="round">
+    <path stroke-width="1.4" stroke-opacity="0.5" d="M40 270C170 250 250 206 380 196 506 186 586 150 712 140"/>
+    <path stroke-width="1.1" stroke-opacity="0.38" d="M96 300C218 280 302 240 428 230 554 220 640 186 768 176"/>
+    <path stroke-width="0.9" stroke-opacity="0.28" d="M180 326C294 306 372 272 486 262 600 252 682 224 794 214"/>
+  </g>
+
+  <!-- 题词 -->
+  <line x1="742" y1="86" x2="742" y2="262" stroke="#8aa79c" stroke-width="1.4"/>
+  <circle cx="742" cy="74" r="2.6" fill="#b56a5c"/>
+  <text x="778" y="130" fill="#6d857b" font-family="'SF Mono','Cascadia Mono',Consolas,monospace" font-size="13" letter-spacing="4.5">LARISEA</text>
+  <text x="776" y="204" fill="#2f4038" font-family="'Songti SC','STSong','SimSun','Source Han Serif SC',serif" font-size="36" letter-spacing="1.4">遇事不决</text>
+  <text x="776" y="258" fill="#2f4038" font-family="'Songti SC','STSong','SimSun','Source Han Serif SC',serif" font-size="36" letter-spacing="1.4">可问春风</text>
+  <text x="778" y="296" fill="#8ba096" font-family="'SF Mono','Cascadia Mono',Consolas,monospace" font-size="10" letter-spacing="2">BUILD · OBSERVE · REFINE</text>
+
+  <rect x="0.5" y="0.5" width="1199" height="339" fill="none" stroke="#e3e6e0" stroke-width="1"/>
+</svg>

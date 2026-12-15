@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 690" width="880" height="690" role="img" aria-label="正在做的三个项目：openframe、lieflat-gongwen、ppt-master">
+  <defs>
+    <style>
+      .ttl { font-family: 'SF Mono','Cascadia Mono',Consolas,monospace; font-size: 20px; font-weight: 600; }
+      .kicker { font-family: 'SF Mono','Cascadia Mono',Consolas,monospace; font-size: 10px; letter-spacing: 2.4px; }
+      .desc { font-family: 'PingFang SC','Microsoft YaHei',sans-serif; font-size: 14px; }
+      .meta { font-family: 'SF Mono','Cascadia Mono',Consolas,monospace; font-size: 11px; letter-spacing: 0.4px; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="879" height="689" fill="#0f171e" stroke="#26333b" stroke-width="1"/>
+
+  <text x="28" y="34" class="kicker" fill="#6f8b82">NOW BUILDING / 正在做</text>
+  <line x1="28" y1="48" x2="852" y2="48" stroke="#26333b" stroke-width="1"/>
+
+  <g>
+    <rect x="28" y="66" width="824" height="178" fill="#141e25" stroke="#26333b" stroke-width="1"/>
+    <rect x="28" y="66" width="3" height="178" fill="#7ea49c"/>
+    <circle cx="62" cy="100" r="6" fill="#b56a5c"/>
+    <text x="82" y="106" class="ttl" fill="#dce8e2">openframe</text>
+    <text x="792" y="105" text-anchor="end" class="meta" fill="#6f8b82">TypeScript · AI 创作</text>
+    <text x="58" y="142" class="desc" fill="#9fb0a8">开源的 AI 漫剧创作工作台：从剧本到角色与场景、分镜、视频生成与导出。</text>
+    <text x="58" y="168" class="desc" fill="#9fb0a8">覆盖 Web 与桌面端，让模型真正进入创作流程，而不只是停在演示。</text>
+    <line x1="58" y1="190" x2="822" y2="190" stroke="#223039" stroke-width="1"/>
+    <text x="58" y="216" class="meta" fill="#7ea49c">剧本 → 角色 / 场景 → 分镜 → 视频 → FCPXML / EDL</text>
+  </g>
+
+  <g>
+    <rect x="28" y="256" width="824" height="178" fill="#141e25" stroke="#26333b" stroke-width="1"/>
+    <rect x="28" y="256" width="3" height="178" fill="#8b9fbb"/>
+    <circle cx="62" cy="290" r="6" fill="#b56a5c"/>
+    <text x="82" y="296" class="ttl" fill="#dce8e2">lieflat-gongwen</text>
+    <text x="792" y="295" text-anchor="end" class="meta" fill="#6f8b82">Skill · 写作量化</text>
+    <text x="58" y="332" class="desc" fill="#9fb0a8">从 102 万字语料中提炼的公文写作 skill，把写作风格变成可测量、可验收的量化标准。</text>
+    <text x="58" y="358" class="desc" fill="#9fb0a8">把"写得好不好"从主观感受，变成能检查、能改进的明确指标。</text>
+    <line x1="58" y1="380" x2="822" y2="380" stroke="#223039" stroke-width="1"/>
+    <text x="58" y="406" class="meta" fill="#7ea49c">102 万字语料 · 风格量化 · 可验收</text>
+  </g>
+
+  <g>
+    <rect x="28" y="446" width="824" height="178" fill="#141e25" stroke="#26333b" stroke-width="1"/>
+    <rect x="28" y="446" width="3" height="178" fill="#c2a878"/>
+    <circle cx="62" cy="480" r="6" fill="#b56a5c"/>
+    <text x="82" y="486" class="ttl" fill="#dce8e2">ppt-master</text>
+    <text x="792" y="485" text-anchor="end" class="meta" fill="#6f8b82">AI · 原生幻灯片</text>
+    <text x="58" y="522" class="desc" fill="#9fb0a8">把文档或主题变成真正的原生 PowerPoint：形状、转场、图表、表格与旁白。</text>
+    <text x="58" y="548" class="desc" fill="#9fb0a8">支持导入自己的 .pptx 模板，生成结果可继续编辑，而不是一张大图。</text>
+    <line x1="58" y1="570" x2="822" y2="570" stroke="#223039" stroke-width="1"/>
+    <text x="58" y="596" class="meta" fill="#7ea49c">原生形状 · 图表 / 表格 · 旁白 · 自定义模板</text>
+  </g>
+
+  <text x="852" y="666" text-anchor="end" class="kicker" fill="#5f7a71">→ 点击上方项目名称查看仓库</text>
+</svg>
