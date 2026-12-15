@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 28" width="900" height="28" role="img" aria-label="分隔线">
+  <g fill="none" stroke="#8c959f" stroke-opacity="0.38" stroke-width="1">
+    <path d="M0 14H410"/>
+    <path d="M490 14H900"/>
+    <path d="M432 14h36"/>
+  </g>
+  <path d="M450 8l6 6-6 6-6-6z" fill="#8c959f" fill-opacity="0.55"/>
+</svg>
