@@ -5,11 +5,11 @@
 -->
 
 <div align="center">
-  <img src="assets/banner.svg" alt="Larisea · 遇事不决，可问春风" width="100%">
+  <img src="banner.svg" alt="Larisea · 遇事不决，可问春风" width="100%">
 </div>
 
 <div align="center">
-  <img src="assets/divider.svg" alt="" width="72%">
+  <img src="divider.svg" alt="" width="72%">
 </div>
 
 你好，我是 **Larisea**。写代码，也做工具——把想法做成能跑起来的东西，再把过程记下来。
@@ -39,7 +39,7 @@ Python · TypeScript · PyTorch · OpenCV · FastAPI · PyQt · MCP / Skill 工�
 - 有想法，就开一个 [Issue](https://github.com/Larisea/Larisea/issues) 聊。
 
 <div align="center">
-  <img src="assets/divider.svg" alt="" width="72%">
+  <img src="divider.svg" alt="" width="72%">
 </div>
 
 <div align="center">
