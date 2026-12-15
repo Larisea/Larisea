@@ -1,36 +1,18 @@
-<!-- Profile README · github.com/Larisea/Larisea -->
-<img src="banner-light.svg#gh-light-mode-only" alt="Larisea · 遇事不决，可问春风" width="100%">
-<img src="banner-dark.svg#gh-dark-mode-only" alt="Larisea · 遇事不决，可问春风" width="100%">
+![visitors](https://komarev.com/ghpvc/?username=Larisea&color=blue)
 
-你好，我是 **Larisea**。写代码，也做工具——把想法做成能跑起来的东西，再把过程记下来。
+<p>
+  <img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" alt="python" width="36" height="36">
+  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="36" height="36">
+  <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="36" height="36">
+  <img src="https://www.vectorlogo.zone/logos/typescriptlang/typescriptlang-icon.svg" alt="typescript" width="36" height="36">
+</p>
 
-近期重心在 **AI 应用与创作工具**，此前做过遥感影像与深度学习。
+<img src="https://github-readme-stats-greatv.vercel.app/api?username=Larisea&show_icons=true&hide_border=true&hide_title=true&include_all_commits=true" alt="Larisea's GitHub stats" />
 
-<img src="projects-light.svg#gh-light-mode-only" alt="正在做的三个项目：openframe、lieflat-gongwen、ppt-master" width="100%">
-<img src="projects-dark.svg#gh-dark-mode-only" alt="正在做的三个项目：openframe、lieflat-gongwen、ppt-master" width="100%">
+### Hi there 👋
 
-<div>
-  <a href="https://github.com/Larisea/openframe">openframe</a> ·
-  <a href="https://github.com/Larisea/lieflat-gongwen">lieflat-gongwen</a> ·
-  <a href="https://github.com/Larisea/ppt-master">ppt-master</a>
-</div>
+我是 Larisea，做遥感影像和深度学习出身，这两年在写一些 AI 应用的小工具。
 
-## 之前做过
+最近在弄 [openframe](https://github.com/Larisea/openframe)（AI 漫剧创作）和 [lieflat-gongwen](https://github.com/Larisea/lieflat-gongwen)（公文写作 skill）。早些时候的 [LOSNet](https://github.com/Larisea/LOSNet)、[AACRNet](https://github.com/Larisea/AACRNet) 是遥感方向的，[remote-sensing-vision](https://github.com/Larisea/remote-sensing-vision) 用来追论文。
 
-- **[LOSNet](https://github.com/Larisea/LOSNet)** / **[AACRNet](https://github.com/Larisea/AACRNet)** — 遥感影像方向的 Python 项目。
-- **[remote-sensing-vision](https://github.com/Larisea/remote-sensing-vision)** — 追踪光学遥感前沿的 skill。
-- **[Mineradio](https://github.com/Larisea/Mineradio)** — 以电影镜头与歌词舞台为核心的沉浸式音乐播放器。
-- **[Typora_Theme_xiangwan](https://github.com/Larisea/Typora_Theme_xiangwan)** — 一个 Typora 主题。
-
-## 用的东西
-
-Python · TypeScript · PyTorch · OpenCV · FastAPI · PyQt · MCP / Skill 工程
-
-## 别处
-
-- [个人网站](https://github.com/Larisea/portfolio)
-- 有想法，就开一个 [Issue](https://github.com/Larisea/Larisea/issues) 聊。
-
----
-
-<sub>遇事不决，可问春风。</sub>
+都是自己折腾的东西，能跑就行。想聊点什么，开个 [issue](https://github.com/Larisea/Larisea/issues) 就好。
